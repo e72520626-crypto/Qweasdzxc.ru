@@ -1,0 +1,2 @@
+# Qweasdzxc.ru
+.ru
